@@ -1,0 +1,14 @@
+{
+  "name": "node-tutorials",
+  "version": "1.0.0",
+  "description": "Node Tutorials",
+  "main": "1-intro.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Prinz Kay",
+  "license": "ISC",
+  "dependencies": {
+    "loadash": "^1.0.0"
+  }
+}
